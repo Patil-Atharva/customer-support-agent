@@ -1,0 +1,7 @@
+secret_key.py
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.adk/
+.google-agents-cli/
